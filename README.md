@@ -16,21 +16,15 @@
 
 <br/>
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryanrezzz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="300" />
-
 ## 🙋‍♂️ About Me
 
-I'm a 3rd-year IT student figuring out the world of **Machine Learning**, **Deep Learning**, and **Generative AI** — one project at a time.
-
-I like building things that actually work, not just tutorials.
-
-🔭 Currently exploring **Neural Networks** & **LLM-powered apps**
-
-🌱 Learning **MLOps**, **LangChain**, **Deep Learning**
-
-⚡ Fun fact: Ranked **Top 2.4%** in Amazon ML Summer Challenge
-
-<br clear="right"/>
+```yaml
+🎓  3rd-year B.Tech IT student @ MMMUT Gorakhpur
+🔭  Currently exploring Neural Networks & LLM-powered apps
+🌱  Learning MLOps, LangChain, Deep Learning
+🏅  Top 2.4% — Amazon ML Summer Challenge (82,790 participants)
+💡  I like building things that actually work, not just tutorials
+```
 
 ---
 
@@ -60,28 +54,6 @@ I like building things that actually work, not just tutorials.
 ---
 
 ## 🚀 What I've Built
-
-<div align="center">
-
-<a href="https://github.com/Ryanrezzz/ANN">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ryanrezzz&repo=ANN&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Ryanrezzz/CandidateScreeningPredictor">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ryanrezzz&repo=CandidateScreeningPredictor&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Ryanrezzz/Movie-Recommendation-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ryanrezzz&repo=Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Ryanrezzz/videoSummarizer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ryanrezzz&repo=videoSummarizer&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Ryanrezzz/ChurnPrediction">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ryanrezzz&repo=ChurnPrediction&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-
-</div>
-
-<br/>
 
 | Project | What it does | Built with |
 |:---|:---|:---|
